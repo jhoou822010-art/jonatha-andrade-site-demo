@@ -1,0 +1,16 @@
+{
+  "businessName": "Jonatha Andrade",
+  "colors": {
+    "brand": "#0b192c",
+    "brandContrast": "#ffffff",
+    "accent": "#00a8ff",
+    "surface": "#1e3e62",
+    "ink": "#ffffff"
+  },
+  "fonts": {
+    "heading": "plus-jakarta-sans",
+    "body": "inter"
+  },
+  "logo": null,
+  "icon": null
+}

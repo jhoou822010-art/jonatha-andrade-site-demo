@@ -1,0 +1,30 @@
+import brand from '../brand.json';
+
+/** Marca do negócio com o SVG exato exigido e o texto formatado (Jonatha em branco, Andrade em #00A8FF). */
+export function BrandMark({ name }: { name: string }) {
+  if (brand.logo) {
+    return (
+      <img src={brand.logo} alt={name} className="block h-9 w-auto max-w-[200px] object-contain" />
+    );
+  }
+  return (
+    <span className="inline-flex items-center gap-2.5">
+      <svg
+        viewBox="0 0 512 512"
+        className="h-8 w-8 shrink-0"
+        style={{ height: '32px', width: '32px' }}
+        aria-hidden="true"
+      >
+        <rect x="16" y="16" width="480" height="480" rx="116" fill="#0B192C" stroke="#00A8FF" strokeOpacity=".5" strokeWidth="6"/>
+        <path d="M206 122V318a60 60 0 0 1-120 0v-30" fill="none" stroke="#fff" strokeWidth="44" strokeLinecap="round"/>
+        <path d="M296 392L366 132L436 392" fill="none" stroke="#00A8FF" strokeWidth="44" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M324 312H408" stroke="#00A8FF" strokeWidth="36" strokeLinecap="round"/>
+        <circle cx="448" cy="106" r="13" fill="#5ED2FF"/>
+      </svg>
+      <span className="inline-flex items-center tracking-tight font-display font-bold">
+        <span className="text-white">Jonatha</span>
+        <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>Andrade</span>
+      </span>
+    </span>
+  );
+}
