@@ -3,10 +3,11 @@
 /* Cores do site. A IA e o editor visual ajustam estes valores. */
 @theme {
   --color-brand: #0b192c;
-  --color-brand-contrast: #ffffff;
+  --color-brand-contrast: #e9e2e2;
   --color-accent: #00a8ff;
   --color-surface: #1e3e62;
-  --color-ink: #ffffff;
+  --color-ink: #000000;
+  --color-ink-light: #1f2933;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
 }

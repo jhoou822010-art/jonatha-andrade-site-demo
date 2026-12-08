@@ -36,7 +36,7 @@ export default function ComoFunciona() {
       icon: Wand2,
       title: 'Geração Inteligente com Motor IA',
       time: 'Dia 3',
-      desc: 'O motor do AND Builder monta a estrutura em código limpo (React + Tailwind), criando a base semântica acessível e pronta para altíssima performance.'
+      desc: 'O motor do AND  Builder monta a estrutura em código limpo (React + Tailwind), criando a base semântica acessível e pronta para altíssima performance.'
     },
     {
       number: '04',
@@ -75,7 +75,7 @@ export default function ComoFunciona() {
             Como Funciona: Do conceito ao site no ar em 6 passos lineares
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-slate-300 max-w-2xl mx-auto" data-ab-id="cf-hero-text">
-            Esqueça meses de reuniões intermináveis e agências tradicionais que nunca cumprem cronogramas. No AND Builder, todo o processo é transparente, rápido e previsível.
+            Esqueça meses de reuniões intermináveis e agências tradicionais que nunca cumprem cronogramas. No AND  Builder, todo o processo é transparente, rápido e previsível.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Link
@@ -171,7 +171,7 @@ export default function ComoFunciona() {
                   <th scope="col" className="px-6 py-4 text-right">Prazo Total Médio</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-line bg-white text-ink">
+              <tbody className="divide-y divide-line bg-white text-ink-light">
                 <tr className="hover:bg-surface/50">
                   <td className="px-6 py-4 font-semibold text-brand">Landing Page de Alta Conversão</td>
                   <td className="px-6 py-4 text-muted">24 horas</td>

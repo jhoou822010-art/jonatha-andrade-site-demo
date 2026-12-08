@@ -145,7 +145,7 @@ export default function Servicos() {
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-accent/30 via-brand to-brand" />
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-2 rounded-full bg-accent/20 px-3.5 py-1 text-xs font-semibold tracking-wide text-blue-200 uppercase ring-1 ring-accent/40" data-ab-id="servicos-hero-badge">
+            <span className="inline-flex items-center gap-2 rounded-full bg-accent/20 px-3.5 py-1 text-xs font-semibold tracking-wide text-ink uppercase ring-1 ring-accent/40" data-ab-id="servicos-hero-badge">
               <Sparkles className="size-3.5" aria-hidden="true" />
               Catálogo de Soluções Especializadas
             </span>

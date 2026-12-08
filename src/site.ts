@@ -1,7 +1,7 @@
 /** Dados gerais do site: nome, frase, contato e menu. O menu acompanha as páginas criadas. */
 export const site = {
-  name: 'Jonatha Andrade',
-  tagline: 'Transforme suas ideias em uma presença digital profissional, moderna e de alto desempenho com Jonatha Andrade.',
+  name: 'AND  Builder',
+  tagline: 'Transforme suas ideias em uma presença digital profissional, moderna e de alto desempenho com AND Builder.',
   /** Contato do rodapé. Campo vazio não aparece. WhatsApp só com números, com DDD. */
   contact: {
     whatsapp: '43984539910',

@@ -30,7 +30,7 @@ export default function Demonstracoes() {
             Veja o que podemos criar para elevar a sua marca
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-slate-300 max-w-2xl mx-auto" data-ab-id="demo-hero-text">
-            Explore nossos protótipos e modelos conceituais interativos desenvolvidos pelo motor AND Builder. Cada projeto une rigor estético, velocidade extrema e arquitetura pensada para conversão.
+            Explore nossos protótipos e modelos conceituais interativos desenvolvidos pelo motor AND  Builder. Cada projeto une rigor estético, velocidade extrema e arquitetura pensada para conversão.
           </p>
           <div className="mt-8 flex justify-center gap-4" data-ab-id="demo-hero-actions">
             <Link
@@ -474,7 +474,7 @@ export default function Demonstracoes() {
                   <Zap className="size-6 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-semibold text-brand text-sm">Prazos de Entrega Reduzidos em até 70%</h4>
-                    <p className="text-xs text-muted mt-1">O motor do AND Builder constrói o código limpo e o design system em minutos, acelerando sua ida ao mercado.</p>
+                    <p className="text-xs text-muted mt-1">O motor do AND  Builder constrói o código limpo e o design system em minutos, acelerando sua ida ao mercado.</p>
                   </div>
                 </div>
               </div>

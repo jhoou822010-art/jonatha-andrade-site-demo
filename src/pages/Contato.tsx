@@ -91,7 +91,7 @@ export default function Contato() {
                   </a>
 
                   {/* E-mail */}
-                  <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-sm" data-ab-id="contato-canal-email">
+                  <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-sm text-black" data-ab-id="contato-canal-email">
                     <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent">
                       <Mail className="size-6" />
                     </span>
@@ -105,7 +105,7 @@ export default function Contato() {
                   </div>
 
                   {/* Telefone & Horário */}
-                  <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-sm" data-ab-id="contato-canal-horario">
+                  <div className="flex items-start gap-4 rounded-2xl border border-line bg-white p-5 shadow-sm text-accent" data-ab-id="contato-canal-horario">
                     <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-accent/10 text-accent">
                       <Clock className="size-6" />
                     </span>
@@ -189,7 +189,7 @@ export default function Contato() {
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                           placeholder="Ex: Carlos Silva"
-                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:outline-none"
+                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                           data-ab-id="contato-input-nome"
                         />
                       </div>
@@ -205,7 +205,7 @@ export default function Contato() {
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                           placeholder="(11) 99999-9999"
-                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:outline-none"
+                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                           data-ab-id="contato-input-telefone"
                         />
                       </div>
@@ -223,7 +223,7 @@ export default function Contato() {
                           value={formData.email}
                           onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                           placeholder="carlos@empresa.com.br"
-                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:outline-none"
+                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                           data-ab-id="contato-input-email"
                         />
                       </div>
@@ -236,7 +236,7 @@ export default function Contato() {
                           id="service"
                           value={formData.service}
                           onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink focus:border-accent focus:bg-white focus:outline-none"
+                          className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                           data-ab-id="contato-select-servico"
                         >
                           <option value="landing-page">Landing Page de Alta Conversão</option>
@@ -258,7 +258,7 @@ export default function Contato() {
                         id="budget"
                         value={formData.budget}
                         onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
-                        className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink focus:border-accent focus:bg-white focus:outline-none"
+                        className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                         data-ab-id="contato-select-investimento"
                       >
                         <option value="ate-3k">Até R$ 3.000 (Projetos ágeis)</option>
@@ -278,7 +278,7 @@ export default function Contato() {
                         value={formData.description}
                         onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                         placeholder="Ex: Somos uma consultoria médica e precisamos renovar nosso site institucional para captar mais pacientes particulares via Google e WhatsApp..."
-                        className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:outline-none"
+                        className="w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 focus:border-accent focus:bg-white focus:text-ink-light focus:outline-none"
                         data-ab-id="contato-textarea-desc"
                       />
                     </div>

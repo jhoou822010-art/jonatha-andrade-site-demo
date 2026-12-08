@@ -32,16 +32,16 @@ export function Footer() {
                 <circle cx="448" cy="106" r="13" fill="#5ED2FF"/>
               </svg>
               <span className="inline-flex items-center tracking-tight font-display font-bold">
-                <span className="text-white">Jonatha</span>
-                <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>Andrade</span>
+                <span className="text-white">AND</span>
+                <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>Builder</span>
               </span>
             </span>
           </span>
-          <p className="max-w-sm text-sm leading-relaxed text-muted" data-ab-id="footer-frase">
+          <p className="max-w-sm text-sm leading-relaxed text-black bg-brand-contrast" data-ab-id="footer-frase">
             {site.tagline}
           </p>
         </div>
-        <div className="flex flex-col gap-3" data-ab-id="footer-menu">
+        <div className="flex flex-col gap-3 text-black bg-brand-contrast" data-ab-id="footer-menu">
           <p className="text-xs font-semibold tracking-wider text-ink uppercase">Navegação</p>
           <ul className="flex flex-col gap-2 text-sm">
             {site.nav.map((item) => (
@@ -58,7 +58,7 @@ export function Footer() {
           </ul>
         </div>
         {hasContact && (
-          <div className="flex flex-col gap-3" data-ab-id="footer-contato">
+          <div className="flex flex-col gap-3 text-black bg-brand-contrast" data-ab-id="footer-contato">
             <p className="text-xs font-semibold tracking-wider text-ink uppercase">Contato</p>
             <ul className="flex flex-col gap-2 text-sm text-muted">
               {whatsapp && (
@@ -108,11 +108,11 @@ export function Footer() {
       </div>
       <div className="border-t border-line">
         <div
-          className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8"
+          className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-xs text-black sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8 bg-brand-contrast"
           data-ab-id="footer-text"
         >
           <span>
-            © {year} Jonatha Andrade. Marca registrada. Todos os direitos reservados. Site criado com AND Builder.
+            © {year} AND  Builder. Marca registrada. Todos os direitos reservados. Site criado com AND  Builder.
           </span>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted/80" data-ab-id="footer-creditos">
             <span>Fotos por</span>

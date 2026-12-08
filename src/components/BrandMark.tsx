@@ -1,10 +1,20 @@
 import brand from '../brand.json';
 
-/** Marca do negócio com o SVG exato exigido e o texto formatado (Jonatha em branco, Andrade em #00A8FF). */
+/** Marca do negócio com o SVG exato exigido e o texto formatado (AND em branco, Builder em #00A8FF). */
 export function BrandMark({ name }: { name: string }) {
+  const displayName = name || 'AND Builder';
+  const [firstWord, ...restWords] = displayName.split(' ');
+  const rest = restWords.join(' ');
+
   if (brand.logo) {
     return (
-      <img src={brand.logo} alt={name} className="block h-9 w-auto max-w-[200px] object-contain" />
+      <span className="inline-flex items-center gap-2.5">
+        <img src={brand.logo} alt={name} className="block h-9 w-auto max-w-[200px] object-contain" />
+        <span className="inline-flex items-center tracking-tight font-display font-bold">
+          <span className="text-white">{firstWord}</span>
+          {rest && <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>{rest}</span>}
+        </span>
+      </span>
     );
   }
   return (
@@ -22,8 +32,8 @@ export function BrandMark({ name }: { name: string }) {
         <circle cx="448" cy="106" r="13" fill="#5ED2FF"/>
       </svg>
       <span className="inline-flex items-center tracking-tight font-display font-bold">
-        <span className="text-white">Jonatha</span>
-        <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>Andrade</span>
+        <span className="text-white">{firstWord}</span>
+        {rest && <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>{rest}</span>}
       </span>
     </span>
   );

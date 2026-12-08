@@ -65,7 +65,7 @@ export default function Diferenciais() {
             Vantagem Competitiva Real
           </span>
           <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl max-w-4xl mx-auto" data-ab-id="dif-hero-title">
-            Por que líderes de mercado escolhem o AND Builder?
+            Por que líderes de mercado escolhem o AND  Builder?
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-slate-300 max-w-2xl mx-auto" data-ab-id="dif-hero-text">
             Combinamos a velocidade e o custo inteligente da tecnologia moderna com a sofisticação visual e o cuidado humano que apenas as melhores agências oferecem.
@@ -89,7 +89,7 @@ export default function Diferenciais() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Análise Frente a Frente</span>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              AND Builder versus Métodos Tradicionais
+              AND  Builder versus Métodos Tradicionais
             </h2>
             <p className="mt-4 text-base text-muted">
               Veja a diferença prática entre ter seu site desenvolvido com a nossa engenharia ágil ou pelos caminhos convencionais.
@@ -104,7 +104,7 @@ export default function Diferenciais() {
                   <th scope="col" className="p-6 text-sm font-bold bg-accent/5 text-accent w-1/4 border-x border-accent/20">
                     <div className="flex items-center gap-1.5 font-display text-base">
                       <Sparkles className="size-4" />
-                      AND Builder
+                      AND  Builder
                     </div>
                     <span className="text-xs font-normal text-muted block mt-0.5">Tecnologia + Consultoria</span>
                   </th>
@@ -198,7 +198,7 @@ export default function Diferenciais() {
             Chega de sofrer com sites lentos ou prazos estourados
           </h2>
           <p className="mt-4 text-base text-slate-300 sm:text-lg" data-ab-id="dif-cta-desc">
-            Dê um salto de autoridade digital e comece a colher resultados reais com a plataforma AND Builder.
+            Dê um salto de autoridade digital e comece a colher resultados reais com a plataforma AND  Builder.
           </p>
           <div className="mt-8 flex justify-center">
             <Link

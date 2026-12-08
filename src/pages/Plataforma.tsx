@@ -36,7 +36,7 @@ export default function Plataforma() {
               O motor tecnológico por trás de sites modernos e escaláveis
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-slate-300" data-ab-id="plataforma-hero-text">
-              Eliminamos templates engessados e lentos de plataformas legadas. O AND Builder une inteligência de geração estática, componentes React nativos e infraestrutura distribuída na nuvem.
+              Eliminamos templates engessados e lentos de plataformas legadas. O AND  Builder une inteligência de geração estática, componentes React nativos e infraestrutura distribuída na nuvem.
             </p>
             <div className="mt-8 flex flex-wrap gap-4" data-ab-id="plataforma-hero-actions">
               <Link
@@ -65,7 +65,7 @@ export default function Plataforma() {
           <div className="text-center max-w-3xl mx-auto mb-16" data-ab-id="plataforma-pilares-header">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Engenharia sem Legado</span>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              Por que a tecnologia do AND Builder é superior?
+              Por que a tecnologia do AND  Builder é superior?
             </h2>
             <p className="mt-4 text-base text-muted">
               Desenvolvido com tecnologias modernas (React, Vite, TypeScript, Tailwind) para garantir velocidade máxima, facilidade de manutenção e indexação privilegiada nos motores de busca.

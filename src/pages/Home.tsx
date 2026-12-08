@@ -62,7 +62,7 @@ export default function Home() {
                 className="max-w-2xl text-lg text-slate-300 sm:text-xl leading-relaxed" 
                 data-ab-id="home-hero-text"
               >
-                O <strong className="text-white\">Jonatha Andrade</strong> cria sites profissionais e sistemas completos guiados por Inteligência Artificial em minutos. Design impecável, máxima conversão e velocidade extrema.
+                O <strong className="text-white\">AND  Builder</strong> cria sites profissionais e sistemas completos guiados por Inteligência Artificial em minutos. Design impecável, máxima conversão e velocidade extrema.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2" data-ab-id="home-hero-actions">
@@ -166,7 +166,7 @@ export default function Home() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-accent font-semibold text-sm uppercase tracking-wider mb-2 block">Tecnologia Interativa</span>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Veja o AND Builder em Ação</h2>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Veja o AND  Builder em Ação</h2>
             <p className="text-slate-300">
               Nossa plataforma interpreta seu briefing em linguagem natural e constrói páginas responsivas, códigos limpos e integrações prontas para vender.
             </p>
@@ -307,7 +307,7 @@ export default function Home() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-accent font-semibold text-sm uppercase tracking-wider mb-2 block">Prova Social</span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">O Que Nossos Clientes Dizem</h2>
-            <p className="text-slate-300">Empresas e empreendedores que transformaram seus resultados digitais com o AND Builder.</p>
+            <p className="text-slate-300">Empresas e empreendedores que transformaram seus resultados digitais com o AND  Builder.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -341,7 +341,7 @@ export default function Home() {
                   ))}
                 </div>
                 <p className="text-slate-300 text-sm italic mb-6 leading-relaxed">
-                  "O suporte e a agilidade do AND Builder superaram todas as expectativas. O site carrega instantaneamente e o visual é de agência premium."
+                  "O suporte e a agilidade do AND  Builder superaram todas as expectativas. O site carrega instantaneamente e o visual é de agência premium."
                 </p>
               </div>
               <div className="flex items-center gap-4">
@@ -363,7 +363,7 @@ export default function Home() {
                   ))}
                 </div>
                 <p className="text-slate-300 text-sm italic mb-6 leading-relaxed">
-                  "Não entendo de programação, mas com o AND Builder consegui gerenciar e atualizar minha plataforma inteira sem complicações. Recomendo muito!"
+                  "Não entendo de programação, mas com o AND  Builder consegui gerenciar e atualizar minha plataforma inteira sem complicações. Recomendo muito!"
                 </p>
               </div>
               <div className="flex items-center gap-4">
@@ -386,7 +386,7 @@ export default function Home() {
           <div className="text-center mb-16">
             <span className="text-accent font-semibold text-sm uppercase tracking-wider mb-2 block">Dúvidas Comuns</span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold mb-4">Perguntas Frequentes</h2>
-            <p className="text-slate-300">Tudo o que você precisa saber sobre a criação do seu site com o AND Builder.</p>
+            <p className="text-slate-300">Tudo o que você precisa saber sobre a criação do seu site com o AND  Builder.</p>
           </div>
 
           <div className="space-y-4">
@@ -398,7 +398,7 @@ export default function Home() {
                 </span>
               </summary>
               <p className="mt-4 text-slate-300 text-sm leading-relaxed">
-                Com o motor de inteligência artificial do AND Builder, sua estrutura principal e páginas essenciais são geradas em minutos. Ajustes finais e publicação ocorrem no mesmo dia.
+                Com o motor de inteligência artificial do AND  Builder, sua estrutura principal e páginas essenciais são geradas em minutos. Ajustes finais e publicação ocorrem no mesmo dia.
               </p>
             </details>
 
@@ -422,7 +422,7 @@ export default function Home() {
                 </span>
               </summary>
               <p className="mt-4 text-slate-300 text-sm leading-relaxed">
-                Sim! Todos os sites criados pelo AND Builder permitem a conexão com seu domínio personalizado (ex: www.suaempresa.com.br) com certificado SSL gratuito incluso.
+                Sim! Todos os sites criados pelo AND  Builder permitem a conexão com seu domínio personalizado (ex: www.suaempresa.com.br) com certificado SSL gratuito incluso.
               </p>
             </details>
 
@@ -449,7 +449,7 @@ export default function Home() {
             Pronto para revolucionar sua <span className="text-accent">presença digital</span>?
           </h2>
           <p className="text-lg text-slate-300 mb-10 max-w-2xl mx-auto">
-            Junte-se a centenas de empresas que já aceleraram seus negócios com o poder do AND Builder.
+            Junte-se a centenas de empresas que já aceleraram seus negócios com o poder do AND  Builder.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
