@@ -36,7 +36,7 @@ export default function Plataforma() {
               O motor tecnológico por trás de sites modernos e escaláveis
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-slate-300" data-ab-id="plataforma-hero-text">
-              Eliminamos templates engessados e lentos de plataformas legadas. O AND  Builder une inteligência de geração estática, componentes React nativos e infraestrutura distribuída na nuvem.
+              Eliminamos templates engessados e lentos de plataformas legadas. O AND Builder une inteligência de geração estática, componentes React nativos e infraestrutura distribuída na nuvem.
             </p>
             <div className="mt-8 flex flex-wrap gap-4" data-ab-id="plataforma-hero-actions">
               <Link
@@ -65,7 +65,7 @@ export default function Plataforma() {
           <div className="text-center max-w-3xl mx-auto mb-16" data-ab-id="plataforma-pilares-header">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Engenharia sem Legado</span>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              Por que a tecnologia do AND  Builder é superior?
+              Por que a tecnologia do AND Builder é superior?
             </h2>
             <p className="mt-4 text-base text-muted">
               Desenvolvido com tecnologias modernas (React, Vite, TypeScript, Tailwind) para garantir velocidade máxima, facilidade de manutenção e indexação privilegiada nos motores de busca.
@@ -73,7 +73,7 @@ export default function Plataforma() {
           </div>
 
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3" data-ab-id="plataforma-grid-pilares">
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-motor-ia">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-motor-ia">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <Cpu className="size-6" />
               </span>
@@ -87,7 +87,7 @@ export default function Plataforma() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-serverless">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-serverless">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <CloudLightning className="size-6" />
               </span>
@@ -101,7 +101,7 @@ export default function Plataforma() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-painel">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-painel">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <SlidersHorizontal className="size-6" />
               </span>
@@ -115,7 +115,7 @@ export default function Plataforma() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-seguranca">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-seguranca">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <Lock className="size-6" />
               </span>
@@ -129,7 +129,7 @@ export default function Plataforma() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-seo">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-seo">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <Zap className="size-6" />
               </span>
@@ -143,7 +143,7 @@ export default function Plataforma() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-banco">
+            <div className="rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift" data-ab-id="pilar-banco">
               <span className="inline-flex size-12 items-center justify-center rounded-xl bg-accent/10 text-accent mb-6">
                 <Database className="size-6" />
               </span>
@@ -161,7 +161,7 @@ export default function Plataforma() {
       </section>
 
       {/* Seção de Integrações */}
-      <section className="bg-white py-20 border-y border-line" data-ab-id="plataforma-integracoes-secao">
+      <section className="bg-card py-20 border-y border-line" data-ab-id="plataforma-integracoes-secao">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Conectividade Total</span>

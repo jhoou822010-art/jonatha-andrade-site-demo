@@ -197,12 +197,12 @@ export default function Servicos() {
               return (
                 <div
                   key={service.id}
-                  className="flex flex-col justify-between rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                  className="flex flex-col justify-between rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                   data-ab-id={`servico-card-${index + 1}`}
                 >
                   <div>
                     <div className="flex items-center justify-between gap-4 mb-5">
-                      <span className="inline-flex size-14 items-center justify-center rounded-xl bg-brand/5 text-brand ring-1 ring-brand/10">
+                      <span className="inline-flex size-14 items-center justify-center rounded-xl bg-inset text-brand ring-1 ring-brand/10">
                         <Icon className="size-7" aria-hidden="true" />
                       </span>
                       <span className="rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold text-accent" data-ab-id={`servico-badge-${index + 1}`}>
@@ -239,7 +239,7 @@ export default function Servicos() {
 
                   <Link
                     to="/contato"
-                    className="inline-flex w-full items-center justify-center rounded-xl bg-brand/5 py-3 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white"
+                    className="inline-flex w-full items-center justify-center rounded-xl bg-inset py-3 text-sm font-semibold text-brand transition-colors hover:bg-brand hover:text-white"
                     data-ab-id={`servico-cta-btn-${index + 1}`}
                   >
                     {service.ctaText}
@@ -253,7 +253,7 @@ export default function Servicos() {
       </section>
 
       {/* Comparativo de Pacotes */}
-      <section className="bg-white py-20 border-y border-line" data-ab-id="servicos-comparativo-secao">
+      <section className="bg-card py-20 border-y border-line" data-ab-id="servicos-comparativo-secao">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Transparência Estrutural</span>
@@ -292,7 +292,7 @@ export default function Servicos() {
               </div>
               <Link
                 to="/contato"
-                className="mt-6 block text-center rounded-xl border border-brand bg-white py-3 text-sm font-semibold text-brand hover:bg-brand/5"
+                className="mt-6 block text-center rounded-xl border border-brand bg-card py-3 text-sm font-semibold text-brand hover:bg-inset"
                 data-ab-id="pacote-express-cta"
               >
                 Solicitar Landing Express
@@ -300,7 +300,7 @@ export default function Servicos() {
             </div>
 
             {/* Pacote 2 - Destaque */}
-            <div className="rounded-2xl border-2 border-accent bg-white p-8 shadow-lift relative flex flex-col justify-between" data-ab-id="pacote-corporativo">
+            <div className="rounded-2xl border-2 border-accent bg-card p-8 shadow-lift relative flex flex-col justify-between" data-ab-id="pacote-corporativo">
               <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-accent px-4 py-1 text-xs font-bold uppercase tracking-wider text-white shadow-sm">
                 Mais Escolhido
               </div>
@@ -364,7 +364,7 @@ export default function Servicos() {
               </div>
               <Link
                 to="/contato"
-                className="mt-6 block text-center rounded-xl border border-brand bg-white py-3 text-sm font-semibold text-brand hover:bg-brand/5"
+                className="mt-6 block text-center rounded-xl border border-brand bg-card py-3 text-sm font-semibold text-brand hover:bg-inset"
                 data-ab-id="pacote-custom-cta"
               >
                 Falar com Arquiteto de Software

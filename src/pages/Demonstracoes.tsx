@@ -30,7 +30,7 @@ export default function Demonstracoes() {
             Veja o que podemos criar para elevar a sua marca
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-slate-300 max-w-2xl mx-auto" data-ab-id="demo-hero-text">
-            Explore nossos protótipos e modelos conceituais interativos desenvolvidos pelo motor AND  Builder. Cada projeto une rigor estético, velocidade extrema e arquitetura pensada para conversão.
+            Explore nossos protótipos e modelos conceituais interativos desenvolvidos pelo motor AND Builder. Cada projeto une rigor estético, velocidade extrema e arquitetura pensada para conversão.
           </p>
           <div className="mt-8 flex justify-center gap-4" data-ab-id="demo-hero-actions">
             <Link
@@ -56,7 +56,7 @@ export default function Demonstracoes() {
               className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 activeFilter === 'todos'
                   ? 'bg-brand text-white shadow-soft'
-                  : 'bg-white text-muted border border-line hover:bg-black/5 hover:text-ink'
+                  : 'bg-card text-muted border border-line hover:bg-black/5 hover:text-ink'
               }`}
               data-ab-id="demo-filtro-todos"
             >
@@ -68,7 +68,7 @@ export default function Demonstracoes() {
               className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 activeFilter === 'saude'
                   ? 'bg-brand text-white shadow-soft'
-                  : 'bg-white text-muted border border-line hover:bg-black/5 hover:text-ink'
+                  : 'bg-card text-muted border border-line hover:bg-black/5 hover:text-ink'
               }`}
               data-ab-id="demo-filtro-saude"
             >
@@ -80,7 +80,7 @@ export default function Demonstracoes() {
               className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 activeFilter === 'servicos'
                   ? 'bg-brand text-white shadow-soft'
-                  : 'bg-white text-muted border border-line hover:bg-black/5 hover:text-ink'
+                  : 'bg-card text-muted border border-line hover:bg-black/5 hover:text-ink'
               }`}
               data-ab-id="demo-filtro-servicos"
             >
@@ -92,7 +92,7 @@ export default function Demonstracoes() {
               className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 activeFilter === 'tecnologia'
                   ? 'bg-brand text-white shadow-soft'
-                  : 'bg-white text-muted border border-line hover:bg-black/5 hover:text-ink'
+                  : 'bg-card text-muted border border-line hover:bg-black/5 hover:text-ink'
               }`}
               data-ab-id="demo-filtro-tecnologia"
             >
@@ -104,7 +104,7 @@ export default function Demonstracoes() {
               className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 ${
                 activeFilter === 'varejo'
                   ? 'bg-brand text-white shadow-soft'
-                  : 'bg-white text-muted border border-line hover:bg-black/5 hover:text-ink'
+                  : 'bg-card text-muted border border-line hover:bg-black/5 hover:text-ink'
               }`}
               data-ab-id="demo-filtro-varejo"
             >
@@ -117,7 +117,7 @@ export default function Demonstracoes() {
             {/* Projeto 1: Tecnologia / SaaS */}
             {(activeFilter === 'todos' || activeFilter === 'tecnologia') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-1"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-1">
@@ -171,7 +171,7 @@ export default function Demonstracoes() {
             {/* Projeto 2: Saúde & Clínicas */}
             {(activeFilter === 'todos' || activeFilter === 'saude') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-2"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-2">
@@ -225,7 +225,7 @@ export default function Demonstracoes() {
             {/* Projeto 3: Serviços & Consultorias */}
             {(activeFilter === 'todos' || activeFilter === 'servicos') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-3"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-3">
@@ -279,7 +279,7 @@ export default function Demonstracoes() {
             {/* Projeto 4: Varejo & E-commerce */}
             {(activeFilter === 'todos' || activeFilter === 'varejo') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-4"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-4">
@@ -333,7 +333,7 @@ export default function Demonstracoes() {
             {/* Projeto 5: Inovação & Design System */}
             {(activeFilter === 'todos' || activeFilter === 'tecnologia' || activeFilter === 'servicos') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-5"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-5">
@@ -387,7 +387,7 @@ export default function Demonstracoes() {
             {/* Projeto 6: Engenharia & Portais */}
             {(activeFilter === 'todos' || activeFilter === 'servicos') && (
               <div
-                className="group flex flex-col rounded-2xl border border-line bg-white overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
+                className="group flex flex-col rounded-2xl border border-line bg-card overflow-hidden shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift"
                 data-ab-id="demo-card-6"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-brand/10" data-ab-id="demo-img-wrapper-6">
@@ -442,7 +442,7 @@ export default function Demonstracoes() {
       </section>
 
       {/* Detalhamento dos Recursos e Responsividade */}
-      <section className="bg-white py-20 border-t border-line" data-ab-id="demo-recursos-secao">
+      <section className="bg-card py-20 border-t border-line" data-ab-id="demo-recursos-secao">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
             <div>
@@ -474,7 +474,7 @@ export default function Demonstracoes() {
                   <Zap className="size-6 text-accent shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-semibold text-brand text-sm">Prazos de Entrega Reduzidos em até 70%</h4>
-                    <p className="text-xs text-muted mt-1">O motor do AND  Builder constrói o código limpo e o design system em minutos, acelerando sua ida ao mercado.</p>
+                    <p className="text-xs text-muted mt-1">O motor do AND Builder constrói o código limpo e o design system em minutos, acelerando sua ida ao mercado.</p>
                   </div>
                 </div>
               </div>

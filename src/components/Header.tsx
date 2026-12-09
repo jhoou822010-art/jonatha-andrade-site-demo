@@ -64,7 +64,7 @@ export function Header() {
         <nav
           id="menu-celular"
           aria-label="Menu principal"
-          className="border-t border-line bg-white px-4 pt-2 pb-4 shadow-lift md:hidden"
+          className="border-t border-line bg-card px-4 pt-2 pb-4 shadow-lift md:hidden"
           data-ab-id="header-nav-celular"
         >
           <ul className="flex flex-col gap-1">

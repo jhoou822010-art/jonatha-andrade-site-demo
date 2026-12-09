@@ -14,7 +14,7 @@ export function Footer() {
   const hasContact = Boolean(whatsapp || phone || email || address);
   const year = new Date().getFullYear();
   return (
-    <footer className="border-t border-line bg-white" data-ab-id="footer">
+    <footer className="border-t border-line bg-card" data-ab-id="footer">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[2fr_1fr_1fr] lg:px-8">
         <div className="flex flex-col gap-3" data-ab-id="footer-marca">
           <span className="font-display text-xl font-bold tracking-tight text-brand">
@@ -25,15 +25,15 @@ export function Footer() {
                 style={{ height: '40px', width: '40px' }}
                 aria-hidden="true"
               >
-                <rect x="16" y="16" width="480" height="480" rx="116" fill="#0B192C" stroke="#00A8FF" strokeOpacity=".5" strokeWidth="6"/>
+                <rect x="16" y="16" width="480" height="480" rx="116" fill="#0B192C" stroke="#00a86b" strokeOpacity=".5" strokeWidth="6"/>
                 <path d="M206 122V318a60 60 0 0 1-120 0v-30" fill="none" stroke="#fff" strokeWidth="44" strokeLinecap="round"/>
-                <path d="M296 392L366 132L436 392" fill="none" stroke="#00A8FF" strokeWidth="44" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M324 312H408" stroke="#00A8FF" strokeWidth="36" strokeLinecap="round"/>
+                <path d="M296 392L366 132L436 392" fill="none" stroke="#00a86b" strokeWidth="44" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M324 312H408" stroke="#00a86b" strokeWidth="36" strokeLinecap="round"/>
                 <circle cx="448" cy="106" r="13" fill="#5ED2FF"/>
               </svg>
               <span className="inline-flex items-center tracking-tight font-display font-bold">
                 <span className="text-white">AND</span>
-                <span style={{ color: '#00A8FF', marginLeft: '0.35rem' }}>Builder</span>
+                <span style={{ color: '#00a86b', marginLeft: '0.35rem' }}>Builder</span>
               </span>
             </span>
           </span>
@@ -112,7 +112,7 @@ export function Footer() {
           data-ab-id="footer-text"
         >
           <span>
-            © {year} AND  Builder. Marca registrada. Todos os direitos reservados. Site criado com AND  Builder.
+            © {year} AND Builder. Marca registrada. Todos os direitos reservados. Site criado com AND Builder.
           </span>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted/80" data-ab-id="footer-creditos">
             <span>Fotos por</span>

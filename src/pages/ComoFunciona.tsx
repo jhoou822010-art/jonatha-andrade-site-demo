@@ -36,7 +36,7 @@ export default function ComoFunciona() {
       icon: Wand2,
       title: 'Geração Inteligente com Motor IA',
       time: 'Dia 3',
-      desc: 'O motor do AND  Builder monta a estrutura em código limpo (React + Tailwind), criando a base semântica acessível e pronta para altíssima performance.'
+      desc: 'O motor do AND Builder monta a estrutura em código limpo (React + Tailwind), criando a base semântica acessível e pronta para altíssima performance.'
     },
     {
       number: '04',
@@ -75,7 +75,7 @@ export default function ComoFunciona() {
             Como Funciona: Do conceito ao site no ar em 6 passos lineares
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-slate-300 max-w-2xl mx-auto" data-ab-id="cf-hero-text">
-            Esqueça meses de reuniões intermináveis e agências tradicionais que nunca cumprem cronogramas. No AND  Builder, todo o processo é transparente, rápido e previsível.
+            Esqueça meses de reuniões intermináveis e agências tradicionais que nunca cumprem cronogramas. No AND Builder, todo o processo é transparente, rápido e previsível.
           </p>
           <div className="mt-8 flex justify-center gap-4">
             <Link
@@ -109,7 +109,7 @@ export default function ComoFunciona() {
               return (
                 <div
                   key={idx}
-                  className="relative rounded-2xl border border-line bg-white p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift flex flex-col justify-between"
+                  className="relative rounded-2xl border border-line bg-card p-8 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-lift flex flex-col justify-between"
                   data-ab-id={`cf-passo-card-${idx + 1}`}
                 >
                   <div>
@@ -117,7 +117,7 @@ export default function ComoFunciona() {
                       <span className="font-display text-3xl font-extrabold text-accent/30">
                         {st.number}
                       </span>
-                      <span className="inline-flex items-center gap-1.5 rounded-full bg-brand/5 px-3 py-1 text-xs font-semibold text-brand">
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-inset px-3 py-1 text-xs font-semibold text-brand">
                         <Clock className="size-3.5 text-accent" />
                         {st.time}
                       </span>
@@ -148,7 +148,7 @@ export default function ComoFunciona() {
       </section>
 
       {/* Tabela de Prazos Transparentes */}
-      <section className="bg-white py-20 border-t border-line" data-ab-id="cf-prazos-secao">
+      <section className="bg-card py-20 border-t border-line" data-ab-id="cf-prazos-secao">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs font-bold uppercase tracking-wider text-accent">Compromisso Contratual</span>
@@ -171,7 +171,7 @@ export default function ComoFunciona() {
                   <th scope="col" className="px-6 py-4 text-right">Prazo Total Médio</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-line bg-white text-ink-light">
+              <tbody className="divide-y divide-line bg-card text-ink-light">
                 <tr className="hover:bg-surface/50">
                   <td className="px-6 py-4 font-semibold text-brand">Landing Page de Alta Conversão</td>
                   <td className="px-6 py-4 text-muted">24 horas</td>
