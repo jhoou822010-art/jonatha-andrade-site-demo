@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jhoou822010-art.github.io/jonatha-andrade-site-demo/sitemap.xml
